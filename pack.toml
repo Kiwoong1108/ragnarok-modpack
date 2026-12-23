@@ -1,12 +1,12 @@
-name = "RAGNAROK"
+name = "야크 마생서버"
 author = "Kiwoong1108"
-version = "0.2.0"
+version = "0.3.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c6e72bad9a2f9e004ad6e885a342589b7f640153bf14abb3f0cfe107332e01da"
+hash = "4b8b7271a14f60103f7744fca29a303b57d28808b2302f3c3a46952dcb1536c3"
 
 [versions]
 minecraft = "1.21.1"
