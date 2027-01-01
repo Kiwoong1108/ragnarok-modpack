@@ -128,3 +128,13 @@ metafile = true
 [[files]]
 file = "kubejs/client_scripts/yak_map.js"
 hash = "6ca98d75ec598c79b294e93b70077431c439d0bf29aad00cf145d0b317fa8a74"
+
+[[files]]
+file = "options.txt"
+hash = "4af173fb17bacf197b27b6de696e08a29dee03547e3b9f3a7ef1b50c98f40dad"
+preserve = true
+
+[[files]]
+file = "resourcepacks/ashen-16x.pw.toml"
+hash = "2b3ce21a58f1a2a0060939d9ff4f521e67672490a4d927c39b9600d19ec19877"
+metafile = true
